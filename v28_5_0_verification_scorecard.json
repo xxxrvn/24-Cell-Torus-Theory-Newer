@@ -1,0 +1,1025 @@
+{
+  "edition": "28.5.0",
+  "continuous_parameters": 14,
+  "tau_0_derived": 2.37005698,
+  "total_passed": 177,
+  "total_assertions": 177,
+  "elapsed_seconds": 151.88,
+  "modules": [
+    {
+      "module": "so10_2T_audit_v28_3",
+      "rc": 0,
+      "elapsed_s": 2.2,
+      "n_pass": 24,
+      "n_total": 24,
+      "checks": [
+        {
+          "status": "PASS",
+          "name": "Assert  1",
+          "detail": "Hurwitz lattice det(B_H) = 0.5 & |2T| = 24                               | det(B_H) = 0.500000, |2T| = 24"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert  2",
+          "detail": "Resolved K3 = T^4_H / 2T orbifold Euler characteristic chi = 24          | chi_orb = 24"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert  3",
+          "detail": "Chiral bulk 2-form projection (b_2^+ = 0, b_2^- = 3)                     | (b_2^+, b_2^-) = (0, 3)"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert  4",
+          "detail": "Primitive integral Kahler class Pfaffian |Pf(M)| = 1                     | |Pf(J_int)| = 1.000000"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert  5",
+          "detail": "Twisted Hurwitz-Epstein Dirichlet sum matches analytic L_tw(5) (< 1e-12) | rel_err = 1.332e-15"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert  6",
+          "detail": "Exact D_4 triality cancellation of differential KK gauge thresholds      | Delta_KK^diff = 0.00e+00, delta_KK^univ = +0.021498"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert  7",
+          "detail": "Empirical calibration matches alpha_em^-1(M_Z) = 127.95100 (< 1e-9)      | alpha_em^-1(M_Z) = 127.951000 => tau_0 = 2.370057"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert  8",
+          "detail": "Measured Fermi anchor v_EW = E_T * exp(-6 * tau_0^2) exact (< 1e-10)     | v_H = 246.21965 GeV, E_T = 1.0675e+17 GeV"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert  9",
+          "detail": "Perturbative UV gauge coupling alpha_GUT^-1(E_T) in [40, 45]             | alpha_GUT^-1(E_T) = 42.94816"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert 10",
+          "detail": "Zero-parameter baseline (M_S = M_V) predicts alpha_s(M_Z) within 1 sigma of PDG | alpha_s(M_Z) = 0.118749 vs 0.11800 +- 0.00090 (+0.38s)"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert 11",
+          "detail": "Baseline sin^2(theta_W)(M_Z) within 1.5% of PDG MSbar 0.23122            | sin^2(theta_W) = 0.22849"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert 12",
+          "detail": "Exact 3-coupling SM match achieved with mild scalar ratios M_S/M_V in [0.3, 3.5] | M_S / M_V in [0.776, 2.036]"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert 13",
+          "detail": "Strict intermediate scale ordering E_T > M_15 > M_LR > v_EW              | M_15 = 3.880e+14 GeV, M_LR = 8.503e+10 GeV"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert 14",
+          "detail": "Rational Model R5 strictly overconstrained (k = 13 params, dof = +5)     | 18 observables - (12 + 1 s_nu) = +5 dof"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert 15",
+          "detail": "Live zero-cached Model R5 global convergence chi^2 / dof < 1.50          | chi^2 = 6.9570 (chi^2/dof = 1.3914)"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert 16",
+          "detail": "All 18 coupled quark, lepton, CKM & PMNS pulls within < 1.50 sigma       | max|pull| = 1.390 sigma"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert 17",
+          "detail": "Hermitian gCP symmetry of M_u, M_d, M_e (< 1e-14)                        | ||M - M^dag|| < 1e-14"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert 18",
+          "detail": "Exact tree-level Strong-CP cancellation theta_bar = 0 (< 1e-13 rad)      | |theta_bar| = 2.193e-15 rad"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert 19",
+          "detail": "Unitarity of CKM and PMNS mixing matrices (< 1e-13)                      | ||U^dag U - I|| < 1e-13"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert 20",
+          "detail": "Normal neutrino mass ordering m_1 < m_2 < m_3                            | m_nu = [0.44, 8.56, 50.16] meV"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert 21",
+          "detail": "Cosmological neutrino mass sum below DESI+Planck 0.072 eV bound          | sum(m_nu) = 0.05916 eV (< 0.072 eV)"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert 22",
+          "detail": "Predicted Dirac CP phase delta_CP inside NuFIT-6 Normal-Ordering interval [125, 345] deg | delta_CP = 270.00 deg"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert 23",
+          "detail": "Autonne-Takagi 10^14x scale invariance & m_bb basis identity (< 1e-13)   | m_bb = 1.4469 meV, err = 3.51e-14 meV"
+        },
+        {
+          "status": "PASS",
+          "name": "Assert 24",
+          "detail": "Multi-instanton dark energy scale rho_Lambda^(1/4) within O(1) of 2.24 meV | rho_L^(1/4) = 2.782 meV (rho_L = 5.992e-47 GeV^4)"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "module": "so10_2T_baryon_proton_v28_3",
+      "rc": 0,
+      "elapsed_s": 38.96,
+      "n_pass": 17,
+      "n_total": 17,
+      "checks": [
+        {
+          "status": "PASS",
+          "name": "Check  1",
+          "detail": "Lagrangian DNN seesaw basis identity residual < 1e-20                | ||lhs - rhs|| = 1.50e-25 GeV"
+        },
+        {
+          "status": "PASS",
+          "name": "Check  2",
+          "detail": "Bulk-diluted M_R3^phys = Z^-1 M_R3^eff matches O(1) M_LR scale [0.5, 1.5] | M_R3^phys = 5.8136e+10 GeV vs M_LR = 8.5034e+10 GeV (ratio = 0.6837)"
+        },
+        {
+          "status": "PASS",
+          "name": "Check  3",
+          "detail": "Perturbative Y_126 eigenvalues at v_R = M_LR / g_2R (max < 1.0)      | eig(Y_126) = [0.00206, 0.0444, 0.3683]"
+        },
+        {
+          "status": "PASS",
+          "name": "Check  4",
+          "detail": "Implied Georgi-Jarlskog VEV v_126^d inside induced [0.25, 0.80] GeV window | v_126^d(seesaw) = 426.96 MeV vs v_126^ind = 0.00 MeV"
+        },
+        {
+          "status": "PASS",
+          "name": "Check  5",
+          "detail": "Type-I loop vs asymptotic Weinberg-operator sign & magnitude match (< 0.2%) | rel_diff = 1.0207e-04"
+        },
+        {
+          "status": "PASS",
+          "name": "Check  6",
+          "detail": "Zero-free-sign matter-over-antimatter sign prediction (eta_B > 0)    | eta_B(Z^-1) = +7.470e-11, eta_B(Z^-2/3) = +4.592e-10"
+        },
+        {
+          "status": "PASS",
+          "name": "Check  7",
+          "detail": "N_1 weak washout survival in (e, mu) channels (K_{1,e}, K_{1,mu} < 1) | K_1 = [0.052, 0.769, 19.3]"
+        },
+        {
+          "status": "PASS",
+          "name": "Check  8",
+          "detail": "Planck eta_B overlap sqrt(zeta_*) near tri-holomorphic Z^-1/3 (< 16%) & perturbative f_33 | sqrt(zeta_*) = 0.17605 vs Z^-1/3 = 0.15376 (f_33=2.22)"
+        },
+        {
+          "status": "PASS",
+          "name": "Check  9",
+          "detail": "Super-Kamiokande p -> e+ pi0 bound (> 2.4e34 yr) satisfied at M_LQ = E_T / 2 | tau(p -> e+ pi0) = 3.151e+38 yr (SK > 2.40e34 yr)"
+        },
+        {
+          "status": "PASS",
+          "name": "Check 10",
+          "detail": "Super-Kamiokande p -> nu_bar K+ bound (> 5.9e33 yr) satisfied at M_LQ = E_T / 2 | tau(p -> nu_bar K+) = 4.009e+39 yr (SK > 5.90e33 yr)"
+        },
+        {
+          "status": "PASS",
+          "name": "Check 11",
+          "detail": "Branching fractions sum to unity & p -> e+ pi0 dominates d=6 gauge decay | BR(e+ pi0) = 86.2%, BR(nu_bar K+) = 6.8%"
+        },
+        {
+          "status": "PASS",
+          "name": "Check 12",
+          "detail": "Implied lower bound M_X^min(Model R5) < M_LQ = E_T / 2               | M_X^min(SK) = 4.986e+15 GeV << M_LQ = 5.337e+16 GeV"
+        },
+        {
+          "status": "PASS",
+          "name": "Check 13",
+          "detail": "Live 2-loop C_23 Dark-QCD confinement ratio Lambda'_QCD / Lambda_QCD in [3.5, 4.5] | Lambda'_QCD = 1.5617 GeV vs Lambda_vis = 0.3930 GeV (ratio = 3.9742)"
+        },
+        {
+          "status": "PASS",
+          "name": "Check 14",
+          "detail": "Zero-cached Dark Baryon band brackets Planck+DESI Omega_DM / Omega_b = 5.36 | Band [4.710, 6.081], central = 5.2527 (m_chi_D = 4.9748 GeV)"
+        },
+        {
+          "status": "PASS",
+          "name": "Check 15",
+          "detail": "Higgsed U(1)'_em photon mass m_gamma' > 1 TeV (zero dark-photon radiation) | m_gamma' = 9.035 TeV"
+        },
+        {
+          "status": "PASS",
+          "name": "Check 16",
+          "detail": "Bullet Cluster self-interaction bound (< 0.5 cm^2/g) passed with broken U(1)'_em | sigma/m(hadronic) = 0.1428 cm^2/g << 0.50"
+        },
+        {
+          "status": "PASS",
+          "name": "Check 17",
+          "detail": "Asymmetric Phi_T reheating (99.87% C_0) & 24-cluster Delta N_eff < 0.17 (Planck+BBN) | BR(C_0)=99.87%, Delta N_eff = 0.0739"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "module": "so10_2T_dark_energy_v28_4",
+      "rc": 0,
+      "elapsed_s": 4.39,
+      "n_pass": 14,
+      "n_total": 14,
+      "checks": [
+        {
+          "status": "PASS",
+          "name": "DE-Check  1",
+          "detail": "Orthonormal metric on 3 bulk 2T-invariant ASD 2-forms (b_2^- = 3)        | ||G_asd - I_3|| < 1e-14"
+        },
+        {
+          "status": "PASS",
+          "name": "DE-Check  2",
+          "detail": "Full rank-3 Chern-Simons anomaly matrix across (SU(3)_c, SU(2)_L, SU(2)_R) | det(M_anom) = -8.0000 != 0"
+        },
+        {
+          "status": "PASS",
+          "name": "DE-Check  3",
+          "detail": "Exact zero QCD color anomaly for symmetric EW dark-energy axion (< 1e-15) | |A_QCD| = 0.00e+00, A_2L = A_2R = -2.5298"
+        },
+        {
+          "status": "PASS",
+          "name": "DE-Check  4",
+          "detail": "Exact zero QCD color anomaly for chiral D-odd dark-energy axion (< 1e-15) | |A_QCD| = 0.00e+00, (A_2L, A_2R) = (+1, -1)"
+        },
+        {
+          "status": "PASS",
+          "name": "DE-Check  5",
+          "detail": "Unified Q=1 YM instanton action 2*pi*alpha_GUT^-1(E_T) matches 48*tau_0^2 (< 0.6%) | S_1loop = 269.851 vs 48*tau_0^2 = 269.624"
+        },
+        {
+          "status": "PASS",
+          "name": "DE-Check  6",
+          "detail": "Strict UV-domination exponent 4 - b_{2L} > 0 across PS, LR, and SM       | 4 - b_2L = (+4.33 PS, +6.50 LR, +7.17 SM)"
+        },
+        {
+          "status": "PASS",
+          "name": "DE-Check  7",
+          "detail": "Exact scale-invariant SU(2)_R instanton plateau 4 - b_{2R}^(PS) = 0 in [M_15, E_T] | 4 - b_2R^(PS) = 4.44e-16, PS share = 100.0000%"
+        },
+        {
+          "status": "PASS",
+          "name": "DE-Check  8",
+          "detail": "2-loop SU(2)_L instanton integral > 99.98% UV-localized in [0.1 E_T, E_T] | UV share = 99.98947%, IR weight(M_Z) = 3.13e-24"
+        },
+        {
+          "status": "PASS",
+          "name": "DE-Check  9",
+          "detail": "Parameter-free instanton amplitude V_0 = 0.5*rho_inst within O(1) thawing window [0.5, 1.5]*rho_obs | V_0(core) = 2.9960e-47 GeV^4 vs rho_obs = 2.5200e-47 GeV^4"
+        },
+        {
+          "status": "PASS",
+          "name": "DE-Check 10",
+          "detail": "Exact Hubble-scale quintessence mass m_phi / H_0 in [1.1, 2.0] ('Why Now?' automatic) | m_phi / H_0 = 1.8058 (n_K=3/2), 1.5638 (n_K=2)"
+        },
+        {
+          "status": "PASS",
+          "name": "DE-Check 11",
+          "detail": "Natural untuned initial misalignment angle theta_i in [1.2, 2.2] rad (no hilltop fine-tuning) | theta_i = 1.7301 rad (99.1 deg)"
+        },
+        {
+          "status": "PASS",
+          "name": "DE-Check 12",
+          "detail": "Friedmann + Klein-Gordon boundary match to Omega_DE,0 = 0.6888 (< 1e-8)  | Omega_DE(z=0) = 0.688809"
+        },
+        {
+          "status": "PASS",
+          "name": "DE-Check 13",
+          "detail": "Predicted thawing equation of state w_0 in DESI DR2 interval [-0.92, -0.70] | w_0(n_K=3/2) = -0.7432, w_0(n_K=2) = -0.8045"
+        },
+        {
+          "status": "PASS",
+          "name": "DE-Check 14",
+          "detail": "Predicted thawing slope w_a < 0 obeying universal thawing relation w_a / (1 + w_0) in [-1.8, -1.4] | w_a = -0.4183, ratio w_a/(1+w_0) = -1.629"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "module": "so10_2T_c23_freezeout_v28_4",
+      "rc": 0,
+      "elapsed_s": 3.39,
+      "n_pass": 12,
+      "n_total": 12,
+      "checks": [
+        {
+          "status": "PASS",
+          "name": "C23-Check  1",
+          "detail": "Unbroken U(1)'_em excluded by neutral dark-atom scattering (> 500 cm^2/g)  | sigma/m(unbroken H'-H') = 17495.1 cm^2/g >> 0.50"
+        },
+        {
+          "status": "PASS",
+          "name": "C23-Check  2",
+          "detail": "Exothermic s-wave chi_D + chi_D_bar -> 2 pi'_23 open (2*m_chi_D > 2*m_pi'23) | 2*m_chi_D = 9.950 GeV > 2*m_pi'23 = 5.466 GeV"
+        },
+        {
+          "status": "PASS",
+          "name": "C23-Check  3",
+          "detail": "Exact BDF freeze-out burns symmetric anti-dark-baryons to Y_bar/Y < 1e-15  | Y_bar / Y = 0.00e+00, Y_chi_D = 8.609e-11"
+        },
+        {
+          "status": "PASS",
+          "name": "C23-Check  4",
+          "detail": "Charged dark pion pi'^+_23 -> e'^+_23 nu'_e decays before BBN (< 0.02 s)   | tau(pi'^+_23) = 4.639e-03 s << 1 s"
+        },
+        {
+          "status": "PASS",
+          "name": "C23-Check  5",
+          "detail": "Neutral dark pion pi'^0_23 -> Z'^*_23 -> e'^+_23 e'^-_23 decays before BBN (< 0.02 s) | tau(pi'^0_23) = 8.809e-03 s << 1 s"
+        },
+        {
+          "status": "PASS",
+          "name": "C23-Check  6",
+          "detail": "Exact 4x4 Dirac trace matches analytic weak s-wave sum(g_V^2) (< 1e-14)    | sum(g_V^2) = 0.919501, <sigma v>_weak = 7.519e-22 GeV^-2"
+        },
+        {
+          "status": "PASS",
+          "name": "C23-Check  7",
+          "detail": "Asymmetric charge-neutral e'^-_23 floor is subdominant (< 1.5% of Omega_DM) | Omega_e'(asym) h^2 = 0.00141 (1.17% of DM)"
+        },
+        {
+          "status": "PASS",
+          "name": "C23-Check  8",
+          "detail": "Detects symmetric weak-only overclosure at hot xi_s = 0.02724 (> 10^5 x DM) | Flagged: Omega_e' h^2 = 3.82e+04 (stable) / Delta N_eff = 118.1 (tau = 7212 s)"
+        },
+        {
+          "status": "PASS",
+          "name": "C23-Check  9",
+          "detail": "Wide 4.7-decade cold cogenesis window exists at m_gamma'23 = 9.17 TeV (Delta Q'=1) | xi_s in [6.15e-10, 3.32e-05] (ratio = 5.41e+04)"
+        },
+        {
+          "status": "PASS",
+          "name": "C23-Check 10",
+          "detail": "Resolution A (cold cogenesis + Delta Q'=1) passes Planck+BBN Delta N_eff < 0.17 & Omega_e'=0 | Delta N_eff(24-cluster) = 0.01218 < 0.17, Omega_e' = 0 (decayed at T_0 = 13.5 keV)"
+        },
+        {
+          "status": "PASS",
+          "name": "C23-Check 11",
+          "detail": "Resolution B (2-body Majoron e'^-_23 -> nu' J' at f = v'_23) decays in equilibrium (tau << t_H) | tau = 6.50e-09 s << t_H(T'=m_e') = 5.78e-05 s (preserves Delta N_eff = 0.0739)"
+        },
+        {
+          "status": "PASS",
+          "name": "C23-Check 12",
+          "detail": "Resolution C (sub-60-MeV gamma'_23 = 48 MeV) burns Y_e'+ -> 0 & passes Bullet Cluster | Y_e'+ = 0.00e+00, Omega_e' h^2 = 0.00141, Yukawa sigma_T/m = 0.157 cm^2/g < 0.50"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "module": "so10_2T_strong_cp_v28_4",
+      "rc": 0,
+      "elapsed_s": 2.25,
+      "n_pass": 12,
+      "n_total": 12,
+      "checks": [
+        {
+          "status": "PASS",
+          "name": "SCP-Check  1",
+          "detail": "SO(10) quartic antisymmetry 10^3*120 === 0 & 10*120^3 === 0 (< 1e-13)      | |10^3*120| = 5.92e-16, |10*120^3| = 3.94e-15"
+        },
+        {
+          "status": "PASS",
+          "name": "SCP-Check  2",
+          "detail": "Exact Hermiticity of all three SO(10) Yukawa matrices Y_10, Y_126, i*Y_120 | max ||Y_a - Y_a^dag|| = 0.00e+00"
+        },
+        {
+          "status": "PASS",
+          "name": "SCP-Check  3",
+          "detail": "Exact tree-level gCP Strong-CP cancellation at E_T (< 1e-14 rad)           | |theta_bar^(tree)(E_T)| = 1.651e-15 rad"
+        },
+        {
+          "status": "PASS",
+          "name": "SCP-Check  4",
+          "detail": "1-loop chirality-flipping scalar thresholds preserve theta_bar = 0 (< 1e-15 rad) | |delta_theta_bar^(1-loop)| = 3.339e-16 rad"
+        },
+        {
+          "status": "PASS",
+          "name": "SCP-Check  5",
+          "detail": "2-loop crossed leptoquark-bidoublet mirror sum (with M_D != M_D^dag) vanishes (< 1e-16) | |delta_theta_bar^(2,cross)| = 9.099e-20 rad"
+        },
+        {
+          "status": "PASS",
+          "name": "SCP-Check  6",
+          "detail": "Exact MSbar 1-loop wavefunction Feynman matching constant c_wf = +1/4 (< 1e-12) | c_wf = -int_0^1 x ln(x) dx = 0.25000000"
+        },
+        {
+          "status": "PASS",
+          "name": "SCP-Check  7",
+          "detail": "2-loop 57-var complex matrix RGE induces Y_d non-Hermiticity yet shifts theta < 1e-13 | ||Yd - Yd^dag||/||Yd|| = 6.783e-03, |delta_theta^(RGE)| = 1.332e-15 rad"
+        },
+        {
+          "status": "PASS",
+          "name": "SCP-Check  8",
+          "detail": "Jarlskog 12-Yukawa CP invariant Im Tr(A_u^2 B_d^2 A_u B_d) < 1e-26         | J_Yuk = 2.474e-29"
+        },
+        {
+          "status": "PASS",
+          "name": "SCP-Check  9",
+          "detail": "Slansky-assigned M_15 (120_R) & M_LR (126bar_H, 10_H) 2-loop shift < 1e-12 rad | |delta_theta^(M_15+M_LR)| = 2.717e-15 rad"
+        },
+        {
+          "status": "PASS",
+          "name": "SCP-Check 10",
+          "detail": "Left-Right W_L - W_R gauge mixing Strong-CP contribution negligible (< 1e-20 rad) | |delta_theta^(W_LR)| = 2.973e-25 rad (xi_LR = 2.86e-20 real)"
+        },
+        {
+          "status": "PASS",
+          "name": "SCP-Check 11",
+          "detail": "Total radiative |theta_bar(M_Z)| strictly below PSI nEDM bound 1.2e-10 rad (> 10x margin) | |theta_bar(M_Z)| = 8.3896e-12 rad (14.3x safety margin)"
+        },
+        {
+          "status": "PASS",
+          "name": "SCP-Check 12",
+          "detail": "Robust across entire perturbative v_120 in [28.4, 173] GeV scan & testable at n2EDM | scan max = 8.393e-12 rad, |d_n| = 1.275e-27 e*cm (n2EDM reach ~1e-27)"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "module": "so10_2T_defects_inflation_v28_4",
+      "rc": 0,
+      "elapsed_s": 39.36,
+      "n_pass": 12,
+      "n_total": 12,
+      "checks": [
+        {
+          "status": "PASS",
+          "name": "DEF-Check  1",
+          "detail": "GUT & Pati-Salam scales E_T, M_15 strictly above H_*, T_max, T_RH (monopoles/walls inflated away) | M_15 = 3.88e+14 >> max(H_*, T_max) = 1.16e+13 GeV"
+        },
+        {
+          "status": "PASS",
+          "name": "DEF-Check  2",
+          "detail": "Kahler T_RH strictly exceeds M_R1(zeta_*) (> 5x) so thermal N_1 leptogenesis holds intact | T_RH = 2.062e+10 GeV > M_R1* = 2.768e+09 GeV (ratio = 7.5x)"
+        },
+        {
+          "status": "PASS",
+          "name": "DEF-Check  3",
+          "detail": "Maximum reheating temperature T_max > M_LR triggers G_3221 -> G_SM x Z_2^M thermally | T_RH (2.06e+10) < M_LR (8.50e+10) < T_max (4.67e+12) GeV"
+        },
+        {
+          "status": "PASS",
+          "name": "DEF-Check  4",
+          "detail": "Exact homotopy pi_2(G_3221 / G_SM) = 0 (zero magnetic monopoles produced at M_LR)    | ker(i_*: pi_1(U(1)_Y) -> pi_1(U(1)_BL)) = 0"
+        },
+        {
+          "status": "PASS",
+          "name": "DEF-Check  5",
+          "detail": "Exact Kibble-Lazarides-Shafi Z_2 matter parity P_M & pi_1 = Z_2 cosmic-string topology | coker_det = 2, P_M(16_F, 10_H, Delta_R^0) = (-1, +1, +1)"
+        },
+        {
+          "status": "PASS",
+          "name": "DEF-Check  6",
+          "detail": "Nonlinear ANO vortex BVP matches exact Bogomol'nyi BPS theorem B(1) = 1 (< 1e-7)     | B(0.25) = 0.75742, B(1.0) = 1.00000000, B(4.0) = 1.34059"
+        },
+        {
+          "status": "PASS",
+          "name": "DEF-Check  7",
+          "detail": "Z_2 B-L cosmic-string tension G*mu safely below NANOGrav/EPTA bound (< 1.5e-10 by > 10^4x) | G*mu(BPS) = 1.085e-15 (1.4e+05x safety margin)"
+        },
+        {
+          "status": "PASS",
+          "name": "DEF-Check  8",
+          "detail": "Radiation-era cosmic-string SGWB plateau safe at LIGO O4 & within DECIGO/BBO reach   | Omega_GW^(plat) h^2 = 2.868e-13"
+        },
+        {
+          "status": "PASS",
+          "name": "DEF-Check  9",
+          "detail": "Self-consistent Planck pivot e-fold horizon N_* in [50, 56] without free reheating param | N_*(n_K=3/2) = 51.671, N_*(n_K=3) = 51.748"
+        },
+        {
+          "status": "PASS",
+          "name": "DEF-Check 10",
+          "detail": "Predicted scalar spectral tilt n_s within 1 sigma of Planck 2018 + ACT (0.9649 +- 0.0042) | n_s(K3) = 0.96166 (-0.77s)"
+        },
+        {
+          "status": "PASS",
+          "name": "DEF-Check 11",
+          "detail": "Predicted tensor-to-scalar ratio r below BICEP/Keck (< 0.036) & testable at LiteBIRD/CMB-S4 | r(n_K=3/2) = 0.00217, r(n_K=3) = 0.00410 (LiteBIRD sigma_r ~ 0.001)"
+        },
+        {
+          "status": "PASS",
+          "name": "DEF-Check 12",
+          "detail": "Small negative spectral running dn_s / d ln k consistent with Planck (-0.0045 +- 0.0067) | dn_s / d ln k = -0.00074"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "module": "so10_2T_uv_completion_v28_4",
+      "rc": 0,
+      "elapsed_s": 3.15,
+      "n_pass": 12,
+      "n_total": 12,
+      "checks": [
+        {
+          "status": "PASS",
+          "name": "UV-Check  1",
+          "detail": "Exact 7 singular 2T-orbits on T^4_H / 2T yield E_6 + D_4 + 4*A_2 + A_1 (rank 19) | b_2^tw = 19, |det(Q_ADE)| = 1944 (3*4*3^4*2)"
+        },
+        {
+          "status": "PASS",
+          "name": "UV-Check  2",
+          "detail": "Total second Betti number b_2(K3) = 3 + 19 = 22 & Hirzebruch signature tau = -16 | b_2(K3) = 22, tau_sig = -16 (Dirac index = +2)"
+        },
+        {
+          "status": "PASS",
+          "name": "UV-Check  3",
+          "detail": "Exact 8D Green-Schwarz topological 2-form tadpole cancellation chi(K3) - c_2(V) = 0 | int_K3 (Tr R^2 - Tr F^2) = 24 - 24 = 0"
+        },
+        {
+          "status": "PASS",
+          "name": "UV-Check  4",
+          "detail": "Faithful 2T -> SO(4)_X spin-connection homomorphism & commuting W_PS (< 1e-14)   | hom_err = 0.00e+00, ||[W_PS, U_14]|| = 0.00e+00"
+        },
+        {
+          "status": "PASS",
+          "name": "UV-Check  5",
+          "detail": "4D vector projection A_mu preserves exact Pati-Salam G_422 (15 + 6) & kills (6,2,2) LQs | A_mu zero modes: (15,1,1)=15, (1,3,1)+(1,1,3)=6, (6,2,2)=0"
+        },
+        {
+          "status": "PASS",
+          "name": "UV-Check  6",
+          "detail": "Exact Hosotani Doublet-Triplet Splitting: 0 colored Higgs triplets survive in A_m | Colored Higgs zero modes in A_m (6_c x 4_X) = 0"
+        },
+        {
+          "status": "PASS",
+          "name": "UV-Check  7",
+          "detail": "Internal A_m yields 4 real (1, 2_L, 2_R) EW bidoublets (matching Branch B1 exactly!) | EW Higgs zero modes = 16 real d.o.f. = 4 real (1,2,2) bidoublets"
+        },
+        {
+          "status": "PASS",
+          "name": "UV-Check  8",
+          "detail": "Resolved K3 contains exactly 5 Z_3-center ADE strata (E_6 + 4*A_2, |det C| = 3)  | N(Z_3 ADE strata) = 5 (6-axion chain <= 21 QCD-free K3 axions)"
+        },
+        {
+          "status": "PASS",
+          "name": "UV-Check  9",
+          "detail": "Exact integer clockwork nullvector Q_{Z_3} u_0 = 0 & boost sqrt(66,430) = 257.7402 | ||Q u_0|| = 0.0e+00, boost = 257.740179"
+        },
+        {
+          "status": "PASS",
+          "name": "UV-Check 10",
+          "detail": "Derived clockwork decay constant f_DE within 5% of K3 no-scale sqrt(3/4) M_Pl_red | f_DE = 0.82785 M_Pl_red (2.016e+18 GeV vs f_raw = 7.82e+15 GeV)"
+        },
+        {
+          "status": "PASS",
+          "name": "UV-Check 11",
+          "detail": "Derived clockwork quintessence mass m_phi / H_0 in Hubble window [1.1, 2.0]      | m_phi / H_0 = 1.8890, theta_i = 1.7575 rad (100.7 deg)"
+        },
+        {
+          "status": "PASS",
+          "name": "UV-Check 12",
+          "detail": "Derived Z_3-ADE clockwork trajectory matches DESI DR2 thawing (w_0, w_a) contour | w_0 = -0.7207, w_a = -0.4566 (slope w_a/(1+w_0) = -1.635)"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "module": "so10_2T_2O_clebsch_v28_4",
+      "rc": 0,
+      "elapsed_s": 2.96,
+      "n_pass": 12,
+      "n_total": 12,
+      "checks": [
+        {
+          "status": "PASS",
+          "name": "R5-Check  1",
+          "detail": "Binary octahedral group 2O closure (|2O|=48, 8 classes, sum d_i^2 = 48)          | |2O| = 48, N_classes = 8, sum(d_i^2) = 48"
+        },
+        {
+          "status": "PASS",
+          "name": "R5-Check  2",
+          "detail": "All 8 unitary 2O irreps satisfy exact homomorphism & character orthogonality (< 1e-13) | hom_err = 1.09e-15, ||<chi_a|chi_b> - I_8|| = 6.96e-16"
+        },
+        {
+          "status": "PASS",
+          "name": "R5-Check  3",
+          "detail": "Frobenius-Schur indicator selects real gCP-compatible irreps {1_+, 1_-, 2_v, 3_+, 3_-} | FS(+1) = ['1_+', '1_-', '2_v', '3_+', '3_-'], FS(-1) = [2_+, 2_-, 4_s]"
+        },
+        {
+          "status": "PASS",
+          "name": "R5-Check  4",
+          "detail": "Adjoint action of all 48 elements of 2O preserves Hurwitz lattice T^4_H in GL(4, Z) | max ||B^-1 adj(q) B - round(.)|| = 8.01e-16"
+        },
+        {
+          "status": "PASS",
+          "name": "R5-Check  5",
+          "detail": "Exact 4 Q_8-fixed points on T^4_H (1 E_6 + 3 D_4) with D_4 triad = 1_+ (+) 2_v   | N(Fix(Q_8)) = 4, D_4 triad = 1*1_+ (+) 1*2_v"
+        },
+        {
+          "status": "PASS",
+          "name": "R5-Check  6",
+          "detail": "Unique 24-point adj(2O)-invariant fixed locus H_24 (1 E_6 + 3 D_4 + 12 A_1 + 8 A_2 = 24) | N(H_24) = 24 = |2T| = chi(K3), A_2 2O-orbits = [8, 12, 12]"
+        },
+        {
+          "status": "PASS",
+          "name": "R5-Check  7",
+          "detail": "Orthonormality of 3-family 1_+ (+) 2_v states {|Psi_1>, |Psi_2>, |Psi_3>} on H_24 | ||U_fam U_fam^T - I_3|| = 4.59e-16"
+        },
+        {
+          "status": "PASS",
+          "name": "R5-Check  8",
+          "detail": "Zero-sum D_4 Laplacians (b_1(K3)=0) enforce exact h_11 = h_12 = h_13 = 0 (< 1e-14) | ||Op_H * 1_24|| = 4.44e-15, max|H_1i| = 9.58e-16"
+        },
+        {
+          "status": "PASS",
+          "name": "R5-Check  9",
+          "detail": "Exact reconstruction of live Rational Model R5 H matrix on H_24 (< 1e-13)        | ||H_rec - H_R5|| = 2.96e-14"
+        },
+        {
+          "status": "PASS",
+          "name": "R5-Check 10",
+          "detail": "R_s-odd octahedral reflection parity enforces exact f_13 = 0 & g_13 = 0 (< 1e-15) | |F_13| = 1.15e-19, |G_13| = 1.15e-19"
+        },
+        {
+          "status": "PASS",
+          "name": "R5-Check 11",
+          "detail": "Nearest-neighbor D_4 tunneling operator enforces exact integer ratio f_23 / f_12 === +4 | f_23 / f_12 = 4.000000000000 (err = 0.00e+00)"
+        },
+        {
+          "status": "PASS",
+          "name": "R5-Check 12",
+          "detail": "Exact reconstruction of live Rational Model R5 F_d, G_u, and G_e matrices (< 1e-13) | ||Fd_rec - Fd_R5|| = 6.20e-17, ||G_rec - G_R5|| = 1.48e-16"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "module": "so10_2T_referee_defense_v28_4",
+      "rc": 0,
+      "elapsed_s": 3.4,
+      "n_pass": 14,
+      "n_total": 14,
+      "checks": [
+        {
+          "status": "PASS",
+          "name": "ADV-Check  1",
+          "detail": "Attack 1a: K3 volume expansion during inflation stays perturbative (Re T_*/Re T_0 < 500) | phi_*/M_Pl = 4.3065, Re(T_*)/Re(T_0) = 144.43"
+        },
+        {
+          "status": "PASS",
+          "name": "ADV-Check  2",
+          "detail": "Attack 1b: Inflationary KK scale M_KK(phi_*) >> H_* (> 500x safety against decompactification) | M_KK(phi_*) = 8.883e+15 GeV = 769.0 * H_*"
+        },
+        {
+          "status": "PASS",
+          "name": "ADV-Check  3",
+          "detail": "Attack 2a: Quantifies 4D gauge-instanton 't Hooft Yukawa crush (< 10^-16 -> requires K3 WS instanton) | det(Y_q) = 2.23e-18 -> V_0(4D gauge) = 6.69e-65 GeV^4 (ruled out; K3 WS V_0 = 3.00e-47)"
+        },
+        {
+          "status": "PASS",
+          "name": "ADV-Check  4",
+          "detail": "Attack 2b: Sub-lattice K3 instanton obeys Axion Weak Gravity Conjecture (S_ws * f_raw <= M_Pl_red) | S_ws * f_raw / M_Pl_red = 0.86603 (= sqrt(3/4) <= 1)"
+        },
+        {
+          "status": "PASS",
+          "name": "ADV-Check  5",
+          "detail": "Attack 3a: WKB exponential action ordering suppresses clockwork star-graph shortcuts (< 5e-3) | exp(-tau_0^2) = 3.6349e-03, B_chain/B_star = 38.0x"
+        },
+        {
+          "status": "PASS",
+          "name": "ADV-Check  6",
+          "detail": "Attack 3b: 2T cyclic transitiveness on D_4 triad kills local Op_1, selecting Wilson-link f_23=4f_12 | w in 2T permutes x_1 -> x_2 -> x_3 -> x_1 (m(x_1)=m(x_2)=m(x_3); int_{x_a}^{x_a} A_m = 0)"
+        },
+        {
+          "status": "PASS",
+          "name": "ADV-Check  7",
+          "detail": "Attack 4a: SU(4)_c Z_4 fractional toron action S = (1/4)*48*tau_0^2 = 12*tau_0^2 reproduces v_EW | E_T * exp(-S_toron/2) = 246.21965 GeV == v_EW"
+        },
+        {
+          "status": "PASS",
+          "name": "ADV-Check  8",
+          "detail": "Attack 4b: Intermediate M_LR scalar-portal bound 10^12x milder than 4D GUT hierarchy tuning | |lambda_{h,LR}| <= 3.43e-16 (1.6e+12x milder than E_T)"
+        },
+        {
+          "status": "PASS",
+          "name": "ADV-Check  9",
+          "detail": "Attack 5a: Post-washout / pre-C_23-sphaleron Affleck-Dine cogenesis window exists (> 1 decade) | T_0 in [1.94e+06, 2.71e+07] GeV (width = 13.9x)"
+        },
+        {
+          "status": "PASS",
+          "name": "ADV-Check 10",
+          "detail": "Attack 5b: Antipodal Z_2 Affleck-Dine decay locks n_B'23/n_B0 to < 1e-12 despite xi_s = 5e-7 | T'_23 = 79.4 TeV > 15.4 TeV, C_0 washout drift = 7.95e-15"
+        },
+        {
+          "status": "PASS",
+          "name": "ADV-Check 11",
+          "detail": "Attack 6: 8D C_3 -> F_4 Kaloper-Padilla sequestering cancels 7.3e17 GeV^4 24-cluster vacuum tension | sum V_vac^(c) = 6.909e+17 GeV^4 -> sequestered baseline = 0.0e+00 GeV^4"
+        },
+        {
+          "status": "PASS",
+          "name": "ADV-Check 12",
+          "detail": "Attack 7a: Unbroken D-parity in [M_15, E_T] fails sin^2(theta_W) (> 0.25), proving E_T D-breaking | sin^2(theta_W)(D-even PS) = 0.25416 (+25s vs 0.23122 -> D-parity MUST break at E_T)"
+        },
+        {
+          "status": "PASS",
+          "name": "ADV-Check 13",
+          "detail": "Attack 7b: Exact W_PS = diag(+I_6,-I_4) gives (15_c,2_L,2_R)_126 (60 states) odd parity -1 -> M_KK = E_T | 126bar W_PS spectrum: +1 (66 states), -1 (60 states == dim(15,2,2)!)"
+        },
+        {
+          "status": "PASS",
+          "name": "ADV-Check 14",
+          "detail": "Attack 7c: 10D Hodge + W_PS forbids holomorphic u-d mixing on (15,2,2)_126 at E_T (< 1e-14) | ||B_15^T W_PS B_15|| = 3.69e-15 === 0 (non-zero 7.75 ONLY when <210_H>=M_15 turns on!)"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "module": "so10_2T_round2_defense_v28_4",
+      "rc": 0,
+      "elapsed_s": 4.51,
+      "n_pass": 12,
+      "n_total": 12,
+      "checks": [
+        {
+          "status": "PASS",
+          "name": "R2-Check  1",
+          "detail": "Attack 2.1a: Smooth K3 bulk bundle index 2*rk(V) - 24 is strictly even (cannot yield N_gen=3) | 2*rk(V) - c_2(V) mod 2 == 0 for all rk(V) -> smooth bulk gives even generations only"
+        },
+        {
+          "status": "PASS",
+          "name": "R2-Check  2",
+          "detail": "Attack 2.1b: 4D fixed-point defect zero modes on H_24 yield odd N_gen = 1 + 2 = 3    | H_24 defect triad 1_+ (+) 2_v = 3 chiral 16_F families (bulk 64_+ vector-like)"
+        },
+        {
+          "status": "PASS",
+          "name": "R2-Check  3",
+          "detail": "Attack 2.2a: Kaloper-Padilla V_min = -0.01 V_0 produces finite 4-volume & <R>_late < 0 | a_max = 5.34, t_life = 331.4 Gyr, <R>_late/H_0^2 = -0.0783 < 0 (balances <R>_inf > 0)"
+        },
+        {
+          "status": "PASS",
+          "name": "R2-Check  4",
+          "detail": "Attack 2.2b: KP AdS turnaround shift preserves DESI DR2 thawing w_0 to < 1e-3        | w_0(KP) = -0.7201 vs w_0(V_min=0) = -0.7207 (|Delta w_0| = 6.04e-04)"
+        },
+        {
+          "status": "PASS",
+          "name": "R2-Check  5",
+          "detail": "Attack 2.5a: Detects -12s alpha_s(M_Z) failure if uncompensated 126bar+120 run in 8D bulk | alpha_s(uncomp. 8D bulk) = 0.10708 (-12.1s vs PDG -> forbids uncompensated bulk 126+120)"
+        },
+        {
+          "status": "PASS",
+          "name": "R2-Check  6",
+          "detail": "Attack 2.5b: 4D fixed-point brane localization / 8D hypermultiplet preserves alpha_s = 0.11875 | alpha_s(4D defect / 8D hyper) = 0.11875 (+0.83s exact match)"
+        },
+        {
+          "status": "PASS",
+          "name": "R2-Check  7",
+          "detail": "Attack 2.3: Detects 10^15 GeV 1-loop Hosotani CW mass & verifies 8D Bose-Fermi KK cancellation | m_H^(1-loop, unprot.) = 4.59e+15 GeV -> 8D bulk (c_bos - c_ferm) = 0.0 isolates Z_4 toron"
+        },
+        {
+          "status": "PASS",
+          "name": "R2-Check  8",
+          "detail": "Attack 2.4a: Detects Planck CMB isocurvature violation for massless d=6 Affleck-Dine phase | beta_iso(massless d=6 AD) = 0.9956 > 0.038 (P_S/P_R = 228.8x)"
+        },
+        {
+          "status": "PASS",
+          "name": "R2-Check  9",
+          "detail": "Attack 2.4b: Dine-Randall-Thomas Hubble A-term (m_theta >= 1.5 H_*) damps beta_iso < 1e-50 | exp(-1.5 N_*) = 2.19e-34 -> beta_iso(DRT) = 1.09e-65 << 0.038 (locks theta_0 == theta_23)"
+        },
+        {
+          "status": "PASS",
+          "name": "R2-Check 10",
+          "detail": "Attack 2.6a: Rules out EW spontaneous gCP breaking via ZKO domain-wall bound (> 10^12x ZKO) | sigma_DW(EW) = 2.29e+04 GeV^3 >> (1 MeV)^3 = 1e-9 GeV^3"
+        },
+        {
+          "status": "PASS",
+          "name": "R2-Check 11",
+          "detail": "Attack 2.6b: High-scale gCP & 2O breaking at >= M_15 >> H_* dilutes walls by exp(-3 N_*) < 1e-60 | M_15 / H_* = 33.6x, wall dilution exp(-3 N_*) = 4.78e-68"
+        },
+        {
+          "status": "PASS",
+          "name": "R2-Check 12",
+          "detail": "Attack 2.6c: 2O parity sigma_CP ~ 1_- forbids linear CP-odd coupling to H_10, Sigma_126 (< 1e-15) | <1_- | 1_+ + 2_v> = 2.8e-17 (forbidden), <(1_-)^2 | 1_+> = 1.0 (real CP-even)"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "module": "so10_2T_round3_inquisitor_v28_4",
+      "rc": 0,
+      "elapsed_s": 38.44,
+      "n_pass": 12,
+      "n_total": 12,
+      "checks": [
+        {
+          "status": "PASS",
+          "name": "R3-Check  1",
+          "detail": "Attack 3.1a: Flags 2x baryon double-counting if boosted thermal + AD both run at 100% | Double-counted Omega_DM/Omega_b = 2.63 (ruled out -> forbids zeta_* boost with AD)"
+        },
+        {
+          "status": "PASS",
+          "name": "R3-Check  2",
+          "detail": "Attack 3.1b: Unboosted geometric zeta === Z^-1 + AD hits Planck eta_B & Omega_DM/Omega_b | f_th(Z^-1) = 11.73%, f_AD = 88.27%, band = [4.16, 5.37]"
+        },
+        {
+          "status": "PASS",
+          "name": "R3-Check  3",
+          "detail": "Attack 3.2a: Tree-level M_LR heavy-bidoublet Kaon CP violation C_4^sd < UTfit bound (>10^11x) | C_4^sd = 2.346e-29 GeV^-2 (1.9e+12x below UTfit epsilon_K)"
+        },
+        {
+          "status": "PASS",
+          "name": "R3-Check  4",
+          "detail": "Attack 3.2b: Charged/neutral M_LR heavy-bidoublet LFV BR(mu -> e gamma) < MEG-II (>10^30x) | BR(mu -> e gamma) = 9.793e-48 << 3.1e-13"
+        },
+        {
+          "status": "PASS",
+          "name": "R3-Check  5",
+          "detail": "Attack 3.3a: Detects gauged B-L Q-ball Jeans instability above M_LR (K_AD < 0)       | K_AD(gauged > M_LR) = -1.1586e-02 < 0 (requires sub-M_LR G_SM-singlet AD phase)"
+        },
+        {
+          "status": "PASS",
+          "name": "R3-Check  6",
+          "detail": "Attack 3.3b: G_SM-singlet AD condensate below M_LR has K_AD > 0 (forbids Q-ball fragmentation) | K_AD(singlet < M_LR) = +6.333e-05 > 0 (sound speed c_s^2 = +K_AD/2 > 0)"
+        },
+        {
+          "status": "PASS",
+          "name": "R3-Check  7",
+          "detail": "Attack 3.4a: Quaternion associativity [L_4(2T), R_4(SU(2)_RX)] = 0 decomposes A_m into 1_RX + 3_RX | ||[L_4, R_4]|| = 0.0e+00, 4 real bidoublets = 1 singlet + 3 SU(2)_RX triplet"
+        },
+        {
+          "status": "PASS",
+          "name": "R3-Check  8",
+          "detail": "Attack 3.4b: Horizontal >= M_15 flavon VEV Higgses all 3 SU(2)_{R,X} vectors above inflation | M(W_RX) >= M_15 = 3.88e+14 GeV >> T_max (0 massless SU(2)_RX bosons in IR)"
+        },
+        {
+          "status": "PASS",
+          "name": "R3-Check  9",
+          "detail": "Attack 3.5a: Detects 3.41 deg CMB birefringence exclusion if bulk axion sits at clockwork head | Delta_beta(head, u_0=243) = 3.75 deg >> 0.60 deg (forbids unaligned head coupling)"
+        },
+        {
+          "status": "PASS",
+          "name": "R3-Check 10",
+          "detail": "Attack 3.5b: Tail-site clockwork coupling satisfies Planck/ACT CMB birefringence (< 0.60 deg) | |Delta phi/f_DE| = 0.4633 rad -> Delta_beta(tail) = 0.0154 deg < 0.60 deg"
+        },
+        {
+          "status": "PASS",
+          "name": "R3-Check 11",
+          "detail": "Attack 3.5c: Unique 1D simultaneous QCD-free & photon-free direction exists in b_2^-(X_4) = 3 | dim ker([A_QCD; A_em]) = 3 - 2 = 1, ||M_anom e_0|| = 5.6e-17 (Delta_beta === 0)"
+        },
+        {
+          "status": "PASS",
+          "name": "R3-Check 12",
+          "detail": "Attack 3.5d: 2-loop EW + Strong-CP scalar nucleon coupling g_{sNN} passes MICROSCOPE (>10^10x) | g_sNN = 2.662e-35 << 1.0e-24 (3.8e+10x safety margin)"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "module": "so10_2T_round4_final_auditor_v28_4",
+      "rc": 0,
+      "elapsed_s": 3.82,
+      "n_pass": 12,
+      "n_total": 12,
+      "checks": [
+        {
+          "status": "PASS",
+          "name": "R4-Check  1",
+          "detail": "Attack 4.1a: Dark neutron-proton splitting m_d'-m_u' > m_e' enforces chi_D = p'_23   | m_d' - m_u' = 190.86 MeV > m_e' = 56.97 MeV"
+        },
+        {
+          "status": "PASS",
+          "name": "R4-Check  2",
+          "detail": "Attack 4.1b: Detects Yukawa SIDM exclusion for too-light <32.9 MeV dark photon in Res C | 15 MeV -> 8.38 cm^2/g (FAIL); viable window [32.89, 56.97] MeV"
+        },
+        {
+          "status": "PASS",
+          "name": "R4-Check  3",
+          "detail": "Attack 4.1c: Benchmark 48 MeV (Res C) & 9.17 TeV (Res A/B) pass Bullet Cluster SIDM (<0.50) | sigma_tot/m: Res-C(48 MeV) = 0.222 cm^2/g, Res-A/B(9.17 TeV) = 0.144 cm^2/g"
+        },
+        {
+          "status": "PASS",
+          "name": "R4-Check  4",
+          "detail": "Attack 4.1d: 2-link antipodal kinetic mixing satisfies BBN photo-dissociation at tau=7104 s | |eps_kin| = 8.22e-09 -> zeta_EM = 4.81e-28 GeV << 1.0e-14 GeV"
+        },
+        {
+          "status": "PASS",
+          "name": "R4-Check  5",
+          "detail": "Attack 4.2a: Exact 8D Spin(14) chiral 64_+ quintic 10-form gauge anomaly Tr(F^5) === 0 | |Tr_{64_+}(F^5)|/||F||^5 = 4.64e-16, |Tr_{64_-}(F^5)|/||F||^5 = 7.83e-17"
+        },
+        {
+          "status": "PASS",
+          "name": "R4-Check  6",
+          "detail": "Attack 4.2b: Exact 8D Spin(14) chiral 64_+ mixed gauge-grav anomaly factor Tr(F^3) === 0 | |Tr_{64_+}(F^3)|/||F||^3 = 1.23e-16 (and A-hat_10(R) === 0 in D = 8)"
+        },
+        {
+          "status": "PASS",
+          "name": "R4-Check  7",
+          "detail": "Attack 4.3a: Minimal SU(4)_c center toron carries exact fractional Pontryagin charge Q = 1/4 | Q_SU4 = (-1*3 mod 4)/4 = 0.2500 -> S_toron = 12*tau_0^2"
+        },
+        {
+          "status": "PASS",
+          "name": "R4-Check  8",
+          "detail": "Attack 4.3b: Paired SU(4)_c x Spin(4)_X twist is single-valued (+1) on bulk 64_+ spinor | cocycle phase (+i)*(-i) = +1.0 (err = 0.0e+00)"
+        },
+        {
+          "status": "PASS",
+          "name": "R4-Check  9",
+          "detail": "Attack 4.4a: Delta B = 2 n-nbar oscillation via M_LR sextet diquark >> Super-K (>10^30x) | tau(n-nbar) = 2.383e+41 s >> 4.7e8 s (5.1e+32x margin)"
+        },
+        {
+          "status": "PASS",
+          "name": "R4-Check 10",
+          "detail": "Attack 4.4b: Orbifold SUSY breaking at M_SUSY = E_T suppresses d=5 proton decay (<10^-11x d=6) | A(d=5, dressed at E_T) / A(d=6) = 7.695e-13"
+        },
+        {
+          "status": "PASS",
+          "name": "R4-Check 11",
+          "detail": "Attack 4.5a: 19 ADE blow-up saxions & 8D gravitino at E_T >> T_max prevent thermal moduli problem | E_T / T_max = 22845.1 -> Boltzmann exp(-22845) === 0"
+        },
+        {
+          "status": "PASS",
+          "name": "R4-Check 12",
+          "detail": "Attack 4.5b: Inflationary misalignment amplitude of E_T-pinned moduli suppressed (< 10^-7) | (H_* / E_T)^2 = 1.171e-08 (instantaneous pre-T_RH decay)"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "module": "so10_2T_10d_flux_stabilization_v28_4",
+      "rc": 0,
+      "elapsed_s": 2.38,
+      "n_pass": 12,
+      "n_total": 12,
+      "checks": [
+        {
+          "status": "PASS",
+          "name": "FLX-Check  1: Exact E_8 -> Spin(14) x U(1) regular embedding & k_2=4 pure E_7 SYM (N_56=0)",
+          "detail": "dim(E_8) = 248 (incl. 64_+), N_56(k_2=4) = 0.0, a_E7 = 8/3"
+        },
+        {
+          "status": "PASS",
+          "name": "FLX-Check  2: Real-integer 3-form fluxes saturate 10D K3 Bianchi budget (16 + 4 + 4 = 24)",
+          "detail": "N_flux = 4, k_1 + k_2 + N_flux = 24 === chi(K3)"
+        },
+        {
+          "status": "PASS",
+          "name": "FLX-Check  3: First-principles Klein singular modulus j(2i) = E_4^3/eta^24 === 66^3 = 287496",
+          "detail": "j(2i) = 287496.0000000 (|j(2i) - 66^3| = 8.15e-10)"
+        },
+        {
+          "status": "PASS",
+          "name": "FLX-Check  4: Zero-parameter tree-level 10D flux root lands at tau_0 = 2.35715 (-0.58%)",
+          "detail": "tau_0(tree) = 2.357147 (W_0 = 1/66^3, A_VY = 18/(4*pi^2))"
+        },
+        {
+          "status": "PASS",
+          "name": "FLX-Check  5: Flags tree-level 2-loop RGE exclusion on alpha_s(M_Z) (-5.78 sigma < -3 sigma)",
+          "detail": "alpha_s(tree) = 0.11280 (-5.78 sigma vs PDG 0.1180+-0.0009)"
+        },
+        {
+          "status": "PASS",
+          "name": "FLX-Check  6: 1-loop DKL worldsheet integral I_DKL(i,2i) & differential K3 threshold C_1loop",
+          "detail": "I_DKL = +0.456913, C_1loop = exp((16-4)/36 * I_DKL) = 1.164515"
+        },
+        {
+          "status": "PASS",
+          "name": "FLX-Check  7: Zero-parameter 1-loop DKL root gives tau_0 = 2.37005 (<0.04% from empirical)",
+          "detail": "tau_0(1-loop DKL) = 2.370054 (rel diff = 0.0379%)"
+        },
+        {
+          "status": "PASS",
+          "name": "FLX-Check  8: Coupled 8-real-field (S, T_T2, U, T_K3) F-term backreaction drift < 0.001%",
+          "detail": "||D_i W|| = 6.09e-15, |delta tau_0 / tau_0| = 0.000136%"
+        },
+        {
+          "status": "PASS",
+          "name": "FLX-Check  9: Stationary 8x8 canonical Minkowski Hessian is strictly positive-definite",
+          "detail": "m_min = 7.49e+11 GeV > 0 (0 tachyons across all 8 real moduli/axions)"
+        },
+        {
+          "status": "PASS",
+          "name": "FLX-Check 10: Moduli hierarchy decouples (S,U) >> H_* and T_2 modes >> T_RH (no moduli problem)",
+          "detail": "m(T_2)/T_RH = 36.4x, m(S,U)/H_* = 3.0e+03x"
+        },
+        {
+          "status": "PASS",
+          "name": "FLX-Check 11: Canonical K3 breathing inflaton mass matches Planck A_s scale (~3.4e13 GeV)",
+          "detail": "m(Phi_T) = 3.376e+13 GeV (empirical A_s benchmark: 3.29e+13 GeV)"
+        },
+        {
+          "status": "PASS",
+          "name": "FLX-Check 12: 1-loop DKL tau_0 predicts alpha_s(M_Z) = 0.11834 (+0.38 sigma PDG agreement)",
+          "detail": "alpha_s(M_Z) = 0.11834 (+0.38 sigma), V_0 = 3.00e-47 GeV^4"
+        }
+      ],
+      "error": ""
+    }
+  ]
+}

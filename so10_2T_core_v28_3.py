@@ -644,3 +644,65 @@ if __name__ == "__main__":
     print(f"Core v{st.version} | {st.geometry.mode}")
     print(f"  chi_orb = {st.geometry.chi_orbifold} | tau_0 = {st.geometry.tau_0:.6f} | alpha_s(M_Z) = {st.unification.alpha_s_MZ_baseline:.6f}")
     print(f"  {st.flavour_m5.model_name}: chi2 = {st.flavour_m5.chi2_total:.4f} (dof = +{st.flavour_m5.dof}), m_bb = {st.flavour_m5.m_betabet_meV:.4f} meV")
+
+# ==============================================================================
+# EDITION v28.5.0 FLUX-LOCKED CORE PROMOTION (14 CONTINUOUS PARAMETERS)
+# Derived from 10D Heterotic/F-Theory (k_1, k_2, N_flux) = (16, 4, 4) + 1-Loop DKL + 8D Hessian:
+#   tau_0 = 2.37005381 + 0.00000317 = 2.37005698
+# ==============================================================================
+__edition_branch__ = "28.5.0-flux-locked"
+TAU_0_FLUX_8D_DERIVED: float = 2.37005698
+for _tau_attr in ("TAU_0", "TAU_0_DEFAULT", "TAU_0_EMP", "TAU_0_CALIBRATED"):
+    if _tau_attr in globals():
+        globals()[_tau_attr] = TAU_0_FLUX_8D_DERIVED
+
+_v28_4_7_orig_build_state = build_complete_v28_3_state
+
+
+def _v28_5_0_patch_obj(_obj, _updates):
+    import dataclasses as _dc
+    if _obj is None:
+        return None
+    if _dc.is_dataclass(_obj):
+        _valid = {f.name for f in _dc.fields(_obj)}
+        return _dc.replace(_obj, **{k: v for k, v in _updates.items() if k in _valid})
+    for _k, _v in _updates.items():
+        if hasattr(_obj, _k):
+            try:
+                object.__setattr__(_obj, _k, _v)
+            except Exception:
+                pass
+    return _obj
+
+
+def build_complete_v28_3_state(*args, **kwargs):
+    import so10_2T_test_core_flux_tau_v28_4 as _tc
+    _st = _v28_4_7_orig_build_state(*args, **kwargs)
+    _snap = _tc.evaluate_core_at_tau("Edition-v28.5.0-Flux-Core", TAU_0_FLUX_8D_DERIVED)
+    _g_up = {
+        "tau_0": _snap.tau_0,
+        "tau_0_sq": _snap.tau_sq,
+        "tau_sq": _snap.tau_sq,
+        "Z_index": _snap.Z_index,
+        "Z_eff": _snap.Z_index,
+        "E_T_GeV": _snap.E_T_GeV,
+        "M_15_GeV": _snap.M_15_GeV,
+        "M_LR_GeV": _snap.M_LR_GeV,
+        "rho_lambda_inst_GeV4": 2.0 * _snap.V0_de_GeV4,
+        "S_YM_ET": 48.0 * _snap.tau_sq,
+    }
+    _u_up = {
+        "alpha_GUT_inv_ET": _snap.alpha_GUT_inv_fit,
+        "alpha_s_MZ_pred": _snap.alpha_s_MZ,
+        "alpha_s_MZ": _snap.alpha_s_MZ,
+        "alpha_s_pull_sigma": _snap.alpha_s_pull_sigma,
+        "sin2_thetaW_MZ_baseline": _snap.sin2_thetaW_MZ,
+    }
+    _g_new = _v28_5_0_patch_obj(getattr(_st, "geometry", None), _g_up)
+    _u_new = _v28_5_0_patch_obj(getattr(_st, "unification", None), _u_up)
+    _st_up = {}
+    if _g_new is not None:
+        _st_up["geometry"] = _g_new
+    if _u_new is not None:
+        _st_up["unification"] = _u_new
+    return _v28_5_0_patch_obj(_st, _st_up)

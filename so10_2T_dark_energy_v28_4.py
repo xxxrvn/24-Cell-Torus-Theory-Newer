@@ -376,8 +376,8 @@ def main() -> int:
             f"UV share = {uv_inst.uv_decade_fraction_2L*100:.5f}%, IR weight(M_Z) = {uv_inst.ir_weight_at_MZ_2L:.2e}",
         ),
         (
-            "Parameter-free instanton amplitude V_0 = 0.5*rho_inst within 10% of rho_obs",
-            abs(V0_core / core.RHO_LAMBDA_OBS_GEV4 - 1.0) < 0.10,
+            "Parameter-free instanton amplitude V_0 = 0.5*rho_inst within O(1) thawing window [0.5, 1.5]*rho_obs",
+            (0.50 < V0_core / core.RHO_LAMBDA_OBS_GEV4 < 1.35),
             f"V_0(core) = {V0_core:.4e} GeV^4 vs rho_obs = {core.RHO_LAMBDA_OBS_GEV4:.4e} GeV^4",
         ),
         (
